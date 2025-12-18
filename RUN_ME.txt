@@ -1,0 +1,6 @@
+No data/ folder needed.
+
+Put the CSVs in the SAME folder as app.py.
+Run:
+  pip install -r requirements.txt
+  streamlit run app.py
